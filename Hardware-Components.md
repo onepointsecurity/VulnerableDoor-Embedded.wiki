@@ -12,7 +12,7 @@ The IoT device is made of 3 principal microcontrolers:
 - Several GPIOs
 
 # Bluetooth
-[[images/Board_BLE.jpg]]
+[[images/Board_BLE.png]]
 
 **HM10 Bluetooth 4.0 board**
 - Compatible with Bluetooth Low Energy
